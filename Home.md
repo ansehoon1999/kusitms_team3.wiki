@@ -38,6 +38,7 @@
 <img src="https://user-images.githubusercontent.com/55428816/113376548-f0e30580-93ac-11eb-90c1-cef4ecc00767.jpg" width="400" height="700"> <img src="https://user-images.githubusercontent.com/55428816/113376632-196aff80-93ad-11eb-83cb-196eb0db0022.jpg" width="400" height="700"> 
 
 
+[노력] https://github.com/Kyoungminn/kusitms_team3
 
 
 
